@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mi</title>
+</head>
+<body>
+     <h1>Hola, somos Zamara y Valentina</h1>
+  <p>Tenemos 16 años y estudiamos en grado décimo.</p>
+  <p>a valentina le gusta jugar voleibol y a zamara le gusta leer y ver series.</p>
+  <hr>
+  <a href="https://www.roblox.com/">Nuestro sitio favorito</a>
+  <img src="https://img.magnific.com/vector-premium/chica-vestido-blanco-camisa-blanca-que-dice-palabra-el_107388-2090.jpg?semt=ais_test_b&w=740&q=80" alt="Roblox logo" width="200">
+</body>
+</html>
