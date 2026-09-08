@@ -1,0 +1,22 @@
+body {
+  background: #c090eb;
+  color: #f7f7f7;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #e781fc;
+}
+
+h2 {
+  color: #f5f3f7;
+}
+
+.tarea {
+  background: #ed9af8;
+  border: 1px solid #1c3252;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
